@@ -1,0 +1,6 @@
+{
+  "name": "HERO CLASH",
+  "description": "A cinematic 2D superhero fighting game featuring Volt and Shade in 10 escalating neon city battles, Boss Fight mode, Best-of-3 rounds, combos, Web Audio SFX, mobile touch controls, and CrazyGames SDK v3 integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
